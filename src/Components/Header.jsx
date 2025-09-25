@@ -46,11 +46,11 @@ const Header = () => {
                             </span>
                         </Link>
 
-                        <Link to="/myproducts" className="text-gray-700 border-2 border-gray-400 px-2.5 py-1.5 rounded-md hover:bg-gray-100 font-medium text-sm">
+                        <Link to="/myproducts" className="text-gray-700 border-2 border-gray-400 px-2.5 py-1.5 rounded-md hover:bg-gray-100 hover:border-gray-500 font-medium text-sm">
                             My Products
                         </Link>
 
-                        <Link to="/sellproduct" className="text-gray-700 border-4 border-gray-600 rounded-full px-2 py-1 hover:border-gray-700 font-medium block whitespace-nowrap text-lg">
+                        <Link to="/sellproduct" className="text-gray-700 border-4 border-gray-600 rounded-full px-2 py-1 hover:border-gray-800 font-medium block whitespace-nowrap text-lg">
                             + SELL
                         </Link>
 
