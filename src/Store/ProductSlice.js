@@ -8,8 +8,6 @@ const productSlice = createSlice({
     },
     reducers : {
         setItems : (state , action)=>{
-            console.log(action.payload);
-            
             state.items = action.payload
         },
         addItems : (state , action)=>{

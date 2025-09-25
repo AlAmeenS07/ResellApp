@@ -101,7 +101,7 @@ const Home = () => {
 
                     {items.map((item) => (
                         <div key={item.id} className="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-lg border transition-shadow duration-300 w-full">
-                            <img src={item.imageUrl || 'https://via.placeholder.com/150'} alt={item.title} className="w-full h-48 object-contain p-4 bg-white" />
+                            <img src={item.imageUrl || null } alt={item.title} className="w-full h-48 object-contain p-4 bg-white" />
 
                             <div className="p-4 flex flex-col">
 

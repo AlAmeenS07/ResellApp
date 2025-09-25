@@ -77,9 +77,6 @@ const Cart = () => {
     }
   }
 
-  console.log(cartItems);
-
-
   return (
     <div className="min-h-screen bg-white p-4 md:p-8">
       <div className="max-w-6xl mx-auto">

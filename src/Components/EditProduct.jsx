@@ -9,7 +9,7 @@ import { Loader } from 'react-feather'
 
 const EditProduct = () => {
 
-  const [imgUrl , setImgUrl] = useState("")
+  const [imgUrl , setImgUrl] = useState(null)
   const [load , setLoad] = useState(false);
   const [imgLoad , setImgLoad] = useState(false)
   

@@ -17,7 +17,7 @@ const MyProducts = () => {
     const myproducts = async ()=>{
       try {
           let prodDetials = await getDocs(collection(db , "products"))
-          setMyProd(prodDetials.docs.map((doc)=> ({...doc.data()})))
+          setMyProd(prodDetials.docs.map((doc)=> ({...doc.data() , id: doc.id})))
       } catch (error) {
         console.log(error.message);
       }
@@ -51,9 +51,6 @@ const MyProducts = () => {
       }
     })
   }
-
-  console.log(myProd);
-  
 
   return (
     <div>
